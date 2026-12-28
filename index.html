@@ -322,7 +322,9 @@
   .contact h2{font-family:Archivo,sans-serif;font-size:1.8rem;letter-spacing:-.02em;margin:0 0 10px;line-height:1.2}
   .contact p{margin:0;opacity:.92;max-width:38em}
   .contact .btn{background:var(--accent);color:#fff}
-  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+  .contact-actions{display:grid;grid-template-columns:1fr;gap:12px;width:380px;max-width:100%}
+  .contact .btn{justify-content:center;width:100%;height:64px;min-height:64px;text-align:center;overflow-wrap:anywhere}
+  @media (max-width:860px){.contact-actions{width:100%}}
   .contact .btn-email{background:#fff;color:var(--accent-strong);border:1.5px solid var(--accent)}
   .contact .btn-email:hover{background:var(--surface-2)}
   .email-btn-text{display:flex;flex-direction:column;line-height:1.3;text-align:left}
@@ -625,7 +627,6 @@
 <footer>
   <div class="wrap">
     <span>Graziela Pereira Santos, Analista de Qualidade e Suporte Técnico · Canoas/RS · Brasil</span>
-    <span>Este portfólio está em revisão e apresenta somente conteúdo público, sem informações internas de empresa ou de clientes.</span>
   </div>
 </footer>
 
